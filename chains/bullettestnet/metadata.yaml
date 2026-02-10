@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../schema.json
+blocks:
+  confirmations: 1
+  estimateBlockTime: 3
+  reorgPeriod: 0
+chainId: 4322
+deployer:
+  name: Bullet
+  url: https://www.bullet.xyz
+displayName: Bullet Testnet
+domainId: 5556
+isTestnet: true
+name: bullettestnet
+nativeToken:
+  decimals: 9
+  name: BULLET
+  symbol: BULLET
+protocol: sealevel
+rpcUrls:
+  - http: https://rollup.testnet.bullet.xyz
