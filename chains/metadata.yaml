@@ -1277,6 +1277,45 @@ bsquared:
     - http: https://mainnet.b2-rpc.com
     - http: https://b2-mainnet.alt.technology
   technicalStack: other
+bulletmainnet:
+  blocks:
+    confirmations: 1
+    estimateBlockTime: 3
+    reorgPeriod: 0
+  chainId: 4321
+  deployer:
+    name: Bullet
+    url: https://www.bullet.xyz
+  displayName: Bullet Mainnet
+  domainId: 5555
+  name: bulletmainnet
+  nativeToken:
+    decimals: 9
+    name: BULLET
+    symbol: BULLET
+  protocol: sealevel
+  rpcUrls:
+    - http: https://rollup.mainnet.bullet.xyz
+bullettestnet:
+  blocks:
+    confirmations: 1
+    estimateBlockTime: 3
+    reorgPeriod: 0
+  chainId: 4322
+  deployer:
+    name: Bullet
+    url: https://www.bullet.xyz
+  displayName: Bullet Testnet
+  domainId: 5556
+  isTestnet: true
+  name: bullettestnet
+  nativeToken:
+    decimals: 9
+    name: BULLET
+    symbol: BULLET
+  protocol: sealevel
+  rpcUrls:
+    - http: https://rollup.testnet.bullet.xyz
 canto:
   blockExplorers:
     - apiUrl: https://explorer.plexnode.wtf/api
