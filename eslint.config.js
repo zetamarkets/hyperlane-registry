@@ -2,7 +2,7 @@ import eslint from '@eslint/js';
 import tseslint from 'typescript-eslint';
 import tsparser from '@typescript-eslint/parser';
 import importPlugin from 'eslint-plugin-import';
-import { yamlEslintConfig } from '@hyperlane-xyz/utils/eslint-rules';
+import { yamlEslintConfig } from '@hyperlane-xyz/upstream-utils/eslint-rules';
 
 export default tseslint.config(
   eslint.configs.recommended,

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0xb4a0d7d5d5cf073e89d5f4c20885a513a60aad9db1b56d39a246ab75a3868fdc"
+    chainName: bulletmainnet
+    collateralAddressOrDenom: token_1895m4f8m7cvwjncdfnfrrvwj0t6ftz2zfhcwup3euczanrvtkcrq6c7m64
+    connections:
+      - token: sealevel|solanamainnet|8xsDjdkKkLXz3rpPmcjRjmaL5u9ynbDDvR3LxLwA2856
+    decimals: 6
+    name: Jupiter Perpetuals Liquidity Provider Token
+    standard: SovHypSynthetic
+    symbol: JLP
+  - addressOrDenom: 8xsDjdkKkLXz3rpPmcjRjmaL5u9ynbDDvR3LxLwA2856
+    chainName: solanamainnet
+    coinGeckoId: jupiter-perpetuals-liquidity-provider-token
+    collateralAddressOrDenom: 27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4
+    connections:
+      - token: sovereign|bulletmainnet|0xb4a0d7d5d5cf073e89d5f4c20885a513a60aad9db1b56d39a246ab75a3868fdc
+    decimals: 6
+    name: Jupiter Perpetuals Liquidity Provider Token
+    standard: SealevelHypCollateral
+    symbol: JLP

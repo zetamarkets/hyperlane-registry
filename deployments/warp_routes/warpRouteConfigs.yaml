@@ -3633,6 +3633,27 @@ JC/base-zeronetwork:
       name: JACKIE CHAIN
       standard: EvmHypSynthetic
       symbol: JC
+JLP/bulletmainnet-solanamainnet:
+  tokens:
+    - addressOrDenom: "0xb4a0d7d5d5cf073e89d5f4c20885a513a60aad9db1b56d39a246ab75a3868fdc"
+      chainName: bulletmainnet
+      collateralAddressOrDenom: token_1895m4f8m7cvwjncdfnfrrvwj0t6ftz2zfhcwup3euczanrvtkcrq6c7m64
+      connections:
+        - token: sealevel|solanamainnet|8xsDjdkKkLXz3rpPmcjRjmaL5u9ynbDDvR3LxLwA2856
+      decimals: 6
+      name: Jupiter Perpetuals Liquidity Provider Token
+      standard: SovHypSynthetic
+      symbol: JLP
+    - addressOrDenom: 8xsDjdkKkLXz3rpPmcjRjmaL5u9ynbDDvR3LxLwA2856
+      chainName: solanamainnet
+      coinGeckoId: jupiter-perpetuals-liquidity-provider-token
+      collateralAddressOrDenom: 27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4
+      connections:
+        - token: sovereign|bulletmainnet|0xb4a0d7d5d5cf073e89d5f4c20885a513a60aad9db1b56d39a246ab75a3868fdc
+      decimals: 6
+      name: Jupiter Perpetuals Liquidity Provider Token
+      standard: SealevelHypCollateral
+      symbol: JLP
 JUP/starknet:
   tokens:
     - addressOrDenom: 7heDuWfoApUWd8Y9rezYnNCVDbj8XB5fkLiTH4uxbocW
@@ -5240,6 +5261,28 @@ SOL/apechain-solanamainnet:
       coinGeckoId: solana
       connections:
         - token: ethereum|apechain|0x16eE589E237f2c70aBE91F87a6C0712C836941bb
+      decimals: 9
+      logoURI: /deployments/warp_routes/SOL/logo.svg
+      name: Solana
+      standard: SealevelHypNative
+      symbol: SOL
+SOL/bulletmainnet-solanamainnet:
+  tokens:
+    - addressOrDenom: "0xd4a8339fded7545c515757724a888bc4b0a7d7ff0aa7f9d41b1006838304db8f"
+      chainName: bulletmainnet
+      collateralAddressOrDenom: token_1y57xm5mrw6905pztcnw9zjghq80urje7dzn0mkfx5wjhxd9tusys4nqc43
+      connections:
+        - token: sealevel|solanamainnet|BWjZcaPiGkYWNV5aoWZzMMEjJpQper1pyvKQHr7bpZnG
+      decimals: 9
+      logoURI: /deployments/warp_routes/SOL/logo.svg
+      name: Solana
+      standard: SovHypSynthetic
+      symbol: SOL
+    - addressOrDenom: BWjZcaPiGkYWNV5aoWZzMMEjJpQper1pyvKQHr7bpZnG
+      chainName: solanamainnet
+      coinGeckoId: solana
+      connections:
+        - token: sovereign|bulletmainnet|0xd4a8339fded7545c515757724a888bc4b0a7d7ff0aa7f9d41b1006838304db8f
       decimals: 9
       logoURI: /deployments/warp_routes/SOL/logo.svg
       name: Solana
@@ -6932,6 +6975,29 @@ USDC/bsc-prom:
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
       standard: EvmHypSynthetic
+      symbol: USDC
+USDC/bulletmainnet-solanamainnet:
+  tokens:
+    - addressOrDenom: "0x00576462dc2fa2d47e551d2431e1d4f1104ce6ff8fbade8272ec2f28cf60b2e6"
+      chainName: bulletmainnet
+      collateralAddressOrDenom: token_1pktcmuswc6fsjgspvc3ktmee3c9r6run0n3960qzxtcd3cm8lcrqxq9k0l
+      connections:
+        - token: sealevel|solanamainnet|5Jkr4vD6hCtyapaS2XDBhj4oGGVGta9fbu347mro34qc
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USD Coin
+      standard: SovHypSynthetic
+      symbol: USDC
+    - addressOrDenom: 5Jkr4vD6hCtyapaS2XDBhj4oGGVGta9fbu347mro34qc
+      chainName: solanamainnet
+      coinGeckoId: usd-coin
+      collateralAddressOrDenom: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+      connections:
+        - token: sovereign|bulletmainnet|0x00576462dc2fa2d47e551d2431e1d4f1104ce6ff8fbade8272ec2f28cf60b2e6
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USD Coin
+      standard: SealevelHypCollateral
       symbol: USDC
 USDC/carrchain:
   tokens:
@@ -10891,6 +10957,29 @@ enzoBTC/bsc-hyperevm:
       name: Lorenzo Wrapped Bitcoin
       standard: EvmHypSynthetic
       symbol: enzoBTC
+jitoSOL/bulletmainnet-solanamainnet:
+  tokens:
+    - addressOrDenom: "0x931ef9a4985eec2bcc940406778980a861d9e7d4842b6b88915a573c61e34b66"
+      chainName: bulletmainnet
+      collateralAddressOrDenom: token_1tkxxzh46ac9y2ptt6trrjsv9tk2y3qpdzd7qthgct687j4gkvuysgz0z4r
+      connections:
+        - token: sealevel|solanamainnet|GDMJ3pnqPbKwhFfHNzURtxsMaj3SSYmgxe3qMXCmBiU8
+      decimals: 9
+      logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+      name: Jito Staked SOL
+      standard: SovHypSynthetic
+      symbol: jitoSOL
+    - addressOrDenom: GDMJ3pnqPbKwhFfHNzURtxsMaj3SSYmgxe3qMXCmBiU8
+      chainName: solanamainnet
+      coinGeckoId: jito-staked-sol
+      collateralAddressOrDenom: J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn
+      connections:
+        - token: sovereign|bulletmainnet|0x931ef9a4985eec2bcc940406778980a861d9e7d4842b6b88915a573c61e34b66
+      decimals: 9
+      logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+      name: Jito Staked SOL
+      standard: SealevelHypCollateral
+      symbol: jitoSOL
 jitoSOL/eclipsemainnet-solanamainnet:
   tokens:
     - addressOrDenom: G3hWozA3c4iK5oSX9rTWFFDo5rS9W49bjhWDgg3gDPk8

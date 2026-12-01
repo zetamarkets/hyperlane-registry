@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0x931ef9a4985eec2bcc940406778980a861d9e7d4842b6b88915a573c61e34b66"
+    chainName: bulletmainnet
+    collateralAddressOrDenom: token_1tkxxzh46ac9y2ptt6trrjsv9tk2y3qpdzd7qthgct687j4gkvuysgz0z4r
+    connections:
+      - token: sealevel|solanamainnet|GDMJ3pnqPbKwhFfHNzURtxsMaj3SSYmgxe3qMXCmBiU8
+    decimals: 9
+    logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+    name: Jito Staked SOL
+    standard: SovHypSynthetic
+    symbol: jitoSOL
+  - addressOrDenom: GDMJ3pnqPbKwhFfHNzURtxsMaj3SSYmgxe3qMXCmBiU8
+    chainName: solanamainnet
+    coinGeckoId: jito-staked-sol
+    collateralAddressOrDenom: J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn
+    connections:
+      - token: sovereign|bulletmainnet|0x931ef9a4985eec2bcc940406778980a861d9e7d4842b6b88915a573c61e34b66
+    decimals: 9
+    logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+    name: Jito Staked SOL
+    standard: SealevelHypCollateral
+    symbol: jitoSOL

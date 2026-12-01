@@ -1,0 +1,27 @@
+bulletmainnet:
+  decimals: 9
+  interchainSecurityModule:
+    threshold: 1
+    type: messageIdMultisigIsm
+    validators:
+      - "0x7aa7562467387812ef6f017d692b70b8069133cf"
+  mailbox: "0x0000000000000000000000000000000000000000"
+  name: Solana
+  owner: FpH4GhxvQYFWVKxvZ8exjSydRSJw9xF7w3JEHoBMv4db
+  rateLimits:
+    inbound:
+      maxTransferrableTokens: "340282366920938463463374607431768211455"
+      replenishmentPerSlot: "340282366920938463463374607431768211455"
+    outbound:
+      maxTransferrableTokens: "300000000000"
+      replenishmentPerSlot: "31000000"
+  symbol: SOL
+  type: synthetic
+solanamainnet:
+  decimals: 9
+  interchainSecurityModule: 2b9N5AVeqmwiMoDSQ64ZzFfx8GwBWTzfVw4Q1pYK2EpL
+  mailbox: E588QtVUvresuXq2KoNEwAmoifCzYGpRBdHByN9KQMbi
+  name: Solana
+  owner: B2sMSLANVUbLX4n29fhButMsT9sPy5Nj5jiwcsrS6f2z
+  symbol: SOL
+  type: native

@@ -1,0 +1,28 @@
+bulletmainnet:
+  decimals: 6
+  interchainSecurityModule:
+    threshold: 1
+    type: messageIdMultisigIsm
+    validators:
+      - "0x7aa7562467387812ef6f017d692b70b8069133cf"
+  mailbox: "0x0000000000000000000000000000000000000000"
+  name: USD Coin
+  owner: FpH4GhxvQYFWVKxvZ8exjSydRSJw9xF7w3JEHoBMv4db
+  rateLimits:
+    inbound:
+      maxTransferrableTokens: "100000000000"
+      replenishmentPerSlot: "10000000000"
+    outbound:
+      maxTransferrableTokens: "75000000000"
+      replenishmentPerSlot: "10416666"
+  symbol: USDC
+  type: synthetic
+solanamainnet:
+  decimals: 6
+  interchainSecurityModule: 2b9N5AVeqmwiMoDSQ64ZzFfx8GwBWTzfVw4Q1pYK2EpL
+  mailbox: E588QtVUvresuXq2KoNEwAmoifCzYGpRBdHByN9KQMbi
+  name: USD Coin
+  owner: B2sMSLANVUbLX4n29fhButMsT9sPy5Nj5jiwcsrS6f2z
+  symbol: USDC
+  token: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+  type: collateral

@@ -1291,9 +1291,10 @@ bulletmainnet:
   name: bulletmainnet
   nativeToken:
     decimals: 9
+    denom: token_1nyl0e0yweragfsatygt24zmd8jrr2vqtvdfptzjhxkguz2xxx3vs0y07u7
     name: BULLET
     symbol: BULLET
-  protocol: sealevel
+  protocol: sovereign
   rpcUrls:
     - http: https://rollup.mainnet.bullet.xyz
 bullettestnet:
@@ -1311,9 +1312,10 @@ bullettestnet:
   name: bullettestnet
   nativeToken:
     decimals: 9
+    denom: token_1nyl0e0yweragfsatygt24zmd8jrr2vqtvdfptzjhxkguz2xxx3vs0y07u7
     name: BULLET
     symbol: BULLET
-  protocol: sealevel
+  protocol: sovereign
   rpcUrls:
     - http: https://rollup.testnet.bullet.xyz
 canto:
