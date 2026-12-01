@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0x00576462dc2fa2d47e551d2431e1d4f1104ce6ff8fbade8272ec2f28cf60b2e6"
+    chainName: bulletmainnet
+    collateralAddressOrDenom: token_1pktcmuswc6fsjgspvc3ktmee3c9r6run0n3960qzxtcd3cm8lcrqxq9k0l
+    connections:
+      - token: sealevel|solanamainnet|5Jkr4vD6hCtyapaS2XDBhj4oGGVGta9fbu347mro34qc
+    decimals: 6
+    logoURI: /deployments/warp_routes/USDC/logo.svg
+    name: USD Coin
+    standard: SovHypSynthetic
+    symbol: USDC
+  - addressOrDenom: 5Jkr4vD6hCtyapaS2XDBhj4oGGVGta9fbu347mro34qc
+    chainName: solanamainnet
+    coinGeckoId: usd-coin
+    collateralAddressOrDenom: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+    connections:
+      - token: sovereign|bulletmainnet|0x00576462dc2fa2d47e551d2431e1d4f1104ce6ff8fbade8272ec2f28cf60b2e6
+    decimals: 6
+    logoURI: /deployments/warp_routes/USDC/logo.svg
+    name: USD Coin
+    standard: SealevelHypCollateral
+    symbol: USDC
